@@ -1,0 +1,8 @@
+{
+  "name": "dukaj-dent",
+  "owner": {"name": "Dukaj Dent"},
+  "description": "Reklama dhe postime për klinikën Dukaj Dent",
+  "plugins": [
+    {"name": "dukaj-dent", "source": "./plugins/dukaj-dent", "description": "Bën reklama dhe postime për Dukaj Dent nga një foto ose një ide"}
+  ]
+}

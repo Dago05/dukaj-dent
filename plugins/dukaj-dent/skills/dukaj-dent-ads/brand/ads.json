@@ -1,0 +1,14 @@
+{
+  "brand": "#061537", "ink": "#061537", "light": "#dff1f4", "accent": "#a9d8e2", "glow": "#b5e0ea", "highlight": "#1a7f98",
+  "rating": "5,0", "rating_source": "110 vlerësime në Google",
+  "font_head": "playfair.ttf", "font_body": "maven.ttf",
+  "logo": "logo.png", "phone": "+383 44 107 343", "address": "Mark Dizdari D6/11, Prishtinë",
+  "ads": [
+    {"name": "1-frika", "photo": "chair.jpg", "x": 400, "size": 88, "headline": "Edhe me frikë,\n*mirë se vjen.*", "sub": "Na e thuaj që në fillim.\nShkojmë me ritmin tënd.", "button": "Cakto një kontroll"},
+    {"name": "2-mos-e-hiq", "photo": "tooth.jpg", "size": 132, "ink": "#ffffff", "headline": "Mos e hiq *ende.*", "highlight": "#7fd0e0", "sub": "Shumë dhëmbë mund të shpëtohen me trajtim\ntë kanalit. Kontrolloje te specialistja."},
+    {"name": "3-vleresimet", "review": {"score": "5,0", "source": "110 vlerësime\nnë Google", "portrait": "doctor.png", "quote": "“Trajtimi në Dukaj Dent më riktheu një buzëqeshje të bukur, të shëndetshme dhe mbi të gjitha natyrale.”", "author": "Donjeta E., vlerësim në dukajdent.com"}},
+    {"name": "4-kafja", "photo": "coffee.jpg", "size": 128, "headline": "Kafja po.\n*Njollat jo.*", "sub": "Zbardhim profesional i dhëmbëve"},
+    {"name": "5-kontrolli-2027", "layout": "panel", "edge": "fade", "photo": "klinika.jpg", "focus": "72% 50%", "size": 128, "headline": "Nise 2027-n me\nnjë *kontroll.*", "button": "Shkruaj “KONTROLL” për termin", "badge": true},
+    {"name": "6-keshilla", "layout": "list", "headline": "4 zakone për\ndhëmbë të *shëndetshëm*", "size": 92, "items": ["Laji dhëmbët dy herë në ditë, nga dy minuta", "Përdor pastë me fluor", "Pastro mes dhëmbëve çdo ditë", "Bëj kontrolle të rregullta te dentisti"]}
+  ]
+}
